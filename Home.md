@@ -1,6 +1,6 @@
 # 📖 User Guide: PJ, the AI architecture for job searching
 
-v 0.1 note: **This** is a job search architecture that's designed to be used with any AI. Right now, it can be used with on-device AI via LM-Studio or with ChatGPT desktop via a project. I'm working on simplifying it down to 3 files so it can be used with web-based Claude, ChatGPT, or whatever. v 0.2, the three file architecture, should be done this weekend.
+v 0.1 note: **This** is a job search architecture that's designed to be used with any AI. Right now, it can be used with on-device AI via LM-Studio, with ChatGPT desktop via a project, or with Claude Pro via a project. I'm working on simplifying it down to 3 files so it can be used with web-based Claude, ChatGPT, or whatever. v 0.2, the three file architecture, should be done this weekend.
 
 ## Install Notes:
 1. Download the whole thing (or fork or whatever your pleasure is).
