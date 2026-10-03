@@ -1,6 +1,6 @@
 # 📖 User Guide: PJ, the AI architecture for job searching
 
-v 0.1 note: **This** is a job search architecture that's designed to be used with any AI. Right now, it can be used with on-device AI via LM-Studio, with ChatGPT desktop via a project, or with Claude Pro via a project. I'm working on simplifying it down to 3 files so it can be used with web-based Claude, ChatGPT, or whatever. v 0.2, the three file architecture, should be done this weekend.
+v 0.1 note: **This** is a job search architecture that's designed to be used with any AI. Right now, it can be used with on-device AI via LM-Studio, with ChatGPT desktop via a project, or with Claude Pro via a project. I'm working on simplifying it down to 3 files so it can be used with web-based Claude, ChatGPT, or whatever. v 0.2, the three file architecture, should be done shortly.
 
 ## Install Notes:
 1. Download the whole thing (or fork or whatever your pleasure is).
@@ -46,7 +46,7 @@ Before you start with anything, use the **Editor** to define your target.
 Use **Scout** to find the actual opportunities.
 1.  **Search & Collate:** Provide a title and job board(s). Scout will find, de-duplicate, and provide a preliminary rating.
 2.  **The 55 Rule:** Scout only presents jobs with a fit score of **55/100 or higher** as prospects.
-3.  **Tracking:** If you like the prospects, tell Scout to write them to your tracking system (CSV or custom).
+3.  **Tracking:** If you like the prospects, tell Scout to write them to your tracking system (CSV or custom) as prospects.
 
 ### Phase 3: Deep Analysis & Gap Filling (The Evaluator)
 This is where the most critical work happens.
@@ -56,6 +56,7 @@ This is where the most critical work happens.
     *   *Example:* If you say "I increased traffic," the Evaluator will prompt you for **metrics**: *"By what percentage? Over what timeframe?"*
     *   Once you provide these details, the Evaluator will ask to add them to your **Evidence Bank**.
     *   Expect it to be very hard on you. That is its job.
+4. If you decide to apply, tell the agent to mark that job as applying or applied or whatever your preferred status is.
 
 ### Phase 4: Tailoring & Execution (The Editor)
 Once the gaps are filled, it is time to create your application materials.
@@ -64,6 +65,9 @@ Once the gaps are filled, it is time to create your application materials.
 
 ### Phase 5: Deep Research (The Researcher)
 If a job listing is complex, you suspect there might be a controversy, or a company is new to you, use the **Researcher**. Because the system maintains job IDs and URLs, the Researcher can perform deep-dives into company culture, industry trends, or specific job requirements.
+
+### Phase 6: Logging
+Tell any agent to log or update a job with a particular status; prospect, applied, not applied, rejected, whatever. Then ask the AI to tell you what your prospects are, or tell it that you have an interview, or whatever it is. All that dat goes into the CSV. You can perform meta-analyses and see what your response rate is on certain types of resumes, or certain job titles, or certain scores, if you take the CSV and put it into whatever AI or spreadsheet software you prefer.
 
 ### 🛡️ Emotional Support (Ellis)
 Career hunting is taxing. If you feel overwhelmed, discouraged, or just need to vent, **Ellis** is always available. Ellis will use your actual evidence, listen to your concerns, and validate you. Ellis will never do toxic positiviy. Your feelings are real. Job searches are hard.
