@@ -6,7 +6,7 @@ v 0.1 note: **This** is a job search architecture that's designed to be used wit
 1. Download the whole thing (or fork or whatever your pleasure is).
 2. Save it somewhere on your computer.
 3. Start a new project in ChatGPT or LM Studio or whatever you use. Sorry, Claude (free) isn't available just yet but should be shortly.
-4. Add the top folder to your project.
+4. Add the folder to your project.
 5. Locate a master resume.
 6. Locate something you've written; preferably something professional or from college.
 7. Tell the project to "Read concierge.md" and follow the wizard's instructions.
