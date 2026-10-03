@@ -12,6 +12,7 @@ v 0.1 note: **This** is a job search architecture that's designed to be used wit
 7. Tell the project to "Read concierge.md" and follow the wizard's instructions.
 8. Read the rest of this for some awesome pro-tips to supercharge your job search.
 9. If the AI doesn't know, tell it where to put new drafts. Don't tell it to edit your master. It doesn't want to, by default.
+10. Your AI may not be able to edit a .CSV if you choose the built-in .CSV file. You're more than welcome to tell it to use a different spreadsheet, database, Airtable, whatever. Make all the changes you want; this is yours.
 
 Everything is inspectable. It could be faster or more efficient if it were Python, but I want anyone with any level of technical skill to be able to audit their own data.
 
