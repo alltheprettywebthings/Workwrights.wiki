@@ -4,13 +4,14 @@ v 0.1 note: **This** is a job search architecture that's designed to be used wit
 
 ## Install Notes:
 1. Download the whole thing (or fork or whatever your pleasure is).
-2. Save it somewhere on your computer.
+2. Save it somewhere on your computer. Unzip if needed, put the whole structure where you want to work with it.
 3. Start a new project in ChatGPT or LM Studio or whatever you use. Sorry, Claude (free) isn't available just yet but should be shortly.
 4. Add the folder to your project.
 5. Locate a master resume.
 6. Locate something you've written; preferably something professional or from college.
 7. Tell the project to "Read concierge.md" and follow the wizard's instructions.
 8. Read the rest of this for some awesome pro-tips to supercharge your job search.
+9. If the AI doesn't know, tell it where to put new drafts. Don't tell it to edit your master. It doesn't want to, by default.
 
 Everything is inspectable. It could be faster or more efficient if it were Python, but I want anyone with any level of technical skill to be able to audit their own data.
 
