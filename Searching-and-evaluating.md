@@ -1,6 +1,6 @@
 # Scout and Evaluator
 
-Both the search and evaluation functions are very persona-specific, and they're pretty good at what they do. You can tweak them.
+Both the search and evaluation functions are very persona-specific, and they're pretty good at what they do. You can tweak them. They are no substitute for human judgement, but they can give you a kick in the pants.
 
 ## Scout
 Scout works best if you use it as a search tool to augment your search. It can replace some of the BS of finding jobs, but it doesn't evaluate them heavily. Give it data, give it job boards, or ask it to suggest them. Just remember to check those outputs, because you'll be the one in the interview.
