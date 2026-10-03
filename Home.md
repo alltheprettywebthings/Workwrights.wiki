@@ -1,6 +1,16 @@
 # 📖 User Guide: PJ, the AI architecture for job searching
 
-v 0.1 note: **This** is a job search architecture that's designed to be used with any AI. Right now, it can be used with on-device AI via LM-Studio or with ChatGPT desktop via a project. I'm working on simplifying it down to 3 files so it can be used with web-based Claude, ChatGPT, or whatever.
+v 0.1 note: **This** is a job search architecture that's designed to be used with any AI. Right now, it can be used with on-device AI via LM-Studio or with ChatGPT desktop via a project. I'm working on simplifying it down to 3 files so it can be used with web-based Claude, ChatGPT, or whatever. v 0.2, the three file architecture, should be done this weekend.
+
+## Install Notes:
+1. Download the whole thing (or fork or whatever your pleasure is).
+2. Save it somewhere on your computer.
+3. Start a new project in ChatGPT or LM Studio or whatever you use. Sorry, Claude (free) isn't available just yet but should be shortly.
+4. Add the top folder to your project.
+5. Locate a master resume.
+6. Locate something you've written; preferably something professional or from college.
+7. Tell the project to "Read concierge.md" and follow the wizard's instructions.
+8. Read the rest of this for some awesome pro-tips to supercharge your job search.
 
 Everything is inspectable. It could be faster or more efficient if it were Python, but I want anyone with any level of technical skill to be able to audit their own data.
 
