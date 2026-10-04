@@ -1,6 +1,6 @@
 # 📖 User Guide: PJ, the AI architecture for job searching
 
-v 0.2 note: **This** is a job search architecture that's designed to be used with any AI.
+v 0.2 note: **This** is a job search architecture that's designed to be used with any AI. This is designed around the idea of central memory and agentic cognitive architectures. The central memory (your database or sheet) helps to avoid hallucinations. If you start to see hallucinations, just open a new chat in the same project, and tell it to read the documents to get up to speed. That will keep the context window to a minimum, which is a major cause of AI mistakes.
 
 ## Install Notes:
 1. Create a folder in Google Sheets, or a database in Notion or Airtable (or similar). Remember the name of your folder or database to give to your AI.
@@ -24,6 +24,20 @@ The most important part of this system is your files: Your resume and evidence b
 - **The Master Resume** is your static history.
 - **The Evidence Bank** is your dynamic, conversational collection of "wins," metrics, and expanded context. At any point, you can tell an agent to add something to your evidence bank. Be specific; numbers help. Pull fresh analytics if you can.
 - **The Goal:** Every interaction with an agent should attempt to move a "vague" achievement from your resume into a "quantifiable" achievement in your evidence bank. Then, you can use those to determine where you really score against a job listing.
+
+## Pro tip(s)
+
+Use the persona names to perform tasks in quick sequence;
+- Scout, take a look at this job listing.
+- Evaluator, give me a gap analysis on that listing.
+- Editor, suggest ways that I can address those gaps.
+
+If you have more experience that's not on your master resume, tell any agent to 'store that in my evidence bank'.
+
+Want to see your current prospects? Say "Show me my current prospects".
+Get rejected? Tell an agent to update a job listing to status=rejected.
+Getting burnt out? Talk to Ellis. Just keep in mind, an AI is no substitute for a therapist.
+***Don't ask the AI to write your resume or cover letter for you***. They will, and you'll lose the human quality of your resume. Instead, ask them to suggest edits, and then make those yourself. The Evaluator, specifically, may argue about your word choice. That's part of its personality.
 
 ---
 
