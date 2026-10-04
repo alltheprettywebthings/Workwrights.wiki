@@ -2,7 +2,7 @@
 
 There are a lot of ways you can use this modular career management architecture, but here are a few that've worked really well.
 
-> ⚠️ **Important!** PJ does *not* rely on the AI to store your data. The AI can write your data to files, and it can edit your files, but your data belongs to you. You can inspect it, you can write to it, and you can always choose to stop using the system, and your data will still be yours. It isn't stored anywhere else unless you choose to let your AI use your data. If you don't want that, turn off that option in your settings; this might be under Project Memory, general settings, or chat-specific settings.
+> ⚠️ **Important!** PJ does *not* rely on the AI to store your data inside your session or chat. The AI can write your data to files, and it can edit your files, but your data belongs to you. You can inspect it, you can write to it, and you can always choose to stop using the system, and your data will still be yours. It isn't stored anywhere else unless you choose to let your AI use your data. If you don't want that, turn off that option in your settings; this might be under Project Memory, general settings, or chat-specific settings.
 
 ---
 
