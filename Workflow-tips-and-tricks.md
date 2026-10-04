@@ -26,7 +26,7 @@ There are a lot of ways you can use this modular career management architecture,
 1. **Use a set of storage folders *and* a database or spreadsheet.**
 2. **Keep three sub-folders in your storage folders:**
    - 👑 **Master:** Keep the master version(s) here and don't edit them (unless you need to).
-   - ✂️ **Derivatives (or drafts):** When you want to start tailoring a resume, tell the AI to copy your master to this folder and rename the copy for the specific job.
+   - ✂️ **Derivatives (or drafts):** When you want to start tailoring a resume, tell the AI to **make a copy of** your master, place it in this folder and rename the copy for the specific job.
    - 📦 **Archive:** This is where old file versions go, or where I put my resumes when I get a rejection notice.
 3. **Follow the 3-2-1 rule for your files:**
    - 3️⃣ 3 total copies of important files
