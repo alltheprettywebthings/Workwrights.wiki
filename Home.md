@@ -8,7 +8,7 @@ You keep your own data. The skill holds only the logic (the personas and their r
 ## Install Notes
 Before you start, have your master resume handy. A writing sample (a cover letter or a long email) is optional, but it helps the Editor match your voice. A dedicated tracker (Airtable, Notion, or a sheet somewhere) is best for this workflow *and* for your own records, but you can start without one.
 
-1. Download the `workwrights` folder from this repo, or the .zip from the release.
+1. Download [the .zip](https://github.com/alltheprettywebthings/Workwrights/releases/tag/v0.4.0) from the latest release.
 2. Install it as a skill:
     - **Claude (web or desktop):** take the .zip from the release, go to **Customize > Skills**, click **Add**, upload the zip, and make sure the skill is enabled. Skills need code execution to be turned on.
     - **Claude Code:** copy the folder to `~/.claude/skills/workwrights/` (or `.claude/skills/` inside a project).
@@ -98,4 +98,4 @@ Tell any agent to log or update a job with a particular status; prospect, applie
 Career hunting is taxing. If you feel overwhelmed, discouraged, or just need to vent, **Ellis** is always available. Ellis will use your actual evidence, listen to your concerns, and validate you. Ellis will never do toxic positivity. Your feelings are real. Job searches are hard. Say things like, "Ellis, I'm feeling burnt out by this job search," or "Ellis, I feel like I'm an impostor," and Ellis will listen.
 
 ### Feedback
-Want to suggest an improvement? Email [me](mailto:ben@theframeworkfile.com) and I'll take a look. This is free, but I'll provide support if I can.
+Want to suggest an improvement? Email [me](mailto:43lgngb0@anonaddy.me) and I'll take a look. This is free, but I'll provide support if I can.
