@@ -42,5 +42,3 @@ Ellis is a caring, empathic career coach. Ellis will listen to your worries and 
 Ellis is not a therapist. If you need help, please seek professional help; it can be life-changing.
 
 Ellis can talk you through the times when you feel burnt out, or when you feel like you aren’t good enough for a job.
-
-Shields download count: [![Github All Releases](https://img.shields.io/github/downloads/alltheprettywebthings/PJ/total.svg)]()
