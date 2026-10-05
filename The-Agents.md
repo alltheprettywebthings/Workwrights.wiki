@@ -23,6 +23,14 @@ The evaluator performs very stringent checks on jobs, your resume, and your evid
 
 Evaluator is also very stringent on you when you provide advice, and will point out when there are minor term mismatches. It can be annoying, but it is consistent.
 
+The evaluator will also find potential situations to answer interview questions with.
+
+### How to prepare for interviews with Evaluator
+
+Ask Evaluator to prepare some interview questions for you; it will use your stories, and prepare behavioral questions.
+
+**Pro Tip**: Want to over-prepare for interviews? Ask it to interview you *and turn on the voice feature*. Claude and ChatGPT will talk to you and you will talk back. They can simulate an interview experience; they ask you questions relative to the job, and you answer based on your experience. Evaluator can even judge you based on consistency with your own evidence. You can be super prepared.
+
 ## 👩‍🔬 Researcher
 The researcher does some very deep research on topics, companies, jobs, controversies, company structures, or anything else you need.
 
