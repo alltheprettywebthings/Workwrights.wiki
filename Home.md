@@ -1,5 +1,9 @@
 # 📖 Workwrights, the modular career intelligence system
 
+v 0.8 note: Qualitative messages added to Scout and Evaluator to remind users that certain actions can use a large amount of their usage allowance.
+
+v 0.7 note: When getting suggestions for tailored resume edits, the suggestions are now ranked by relevance.
+
 v 0.6 note: Added a light search mode to help users of free AI plans reduce their token usage by Scout. To switch to light search, say "switch to light search".
 
 v 0.5 note: Added versioning, an update method, and logic to flag low-quality job postings. To upgrade, just attach the new skill, ask your AI to scan it, and say "wrks"; it should give you some update options.
@@ -100,4 +104,4 @@ Tell any agent to log or update a job with a particular status; prospect, applie
 Career hunting is taxing. If you feel overwhelmed, discouraged, or just need to vent, **Ellis** is always available. Ellis will use your actual evidence, listen to your concerns, and validate you. Ellis will never do toxic positivity. Your feelings are real. Job searches are hard. Say things like, "Ellis, I'm feeling burnt out by this job search," or "Ellis, I feel like I'm an impostor," and Ellis will listen.
 
 ### Feedback
-Want to suggest an improvement? Email [me](mailto:ben@theframeworkfile.com) and I'll take a look. This is free, but I'll provide support if I can.
+Want to suggest an improvement? Email [me](mailto:43lgngb0@anonaddy.me) and I'll take a look. This is free, but I'll provide support if I can.
